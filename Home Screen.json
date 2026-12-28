@@ -365,7 +365,7 @@
       "buttonText": "लॉग इन करें",
       "registerButtonText": "रजिस्टर करें",
       "loginUrl": "",
-      "authScriptUrl": ""
+      "authScriptUrl": "https://script.google.com/macros/s/AKfycbyBdJFwQlkra6tVPAj1GBlTUGGFI9EFiJJq9cjJ7p2Uhq0QlABsjTtDRQXqY3aNkzcErQ/exec"
     },
     "noticesTitle": "नई सूचना",
     "notices": [

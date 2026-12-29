@@ -1,5 +1,5 @@
 {
-  "siteSettings": {
+  "site": {
     "title": "महर्षि मेँहीँ अमृत साहित्य-भण्डार",
     "bannerUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFVYPTbk7qMeGzX7HJegZMCr7pzEr6EFYuy6dk6Ep8F1VrpgVjYyebKiBooXKUYHazp7U-pMX11sncA8QaC-IBMprRK4dt-Hr70XmIQ83GePzakRLFS65ouOfxPd5fsa79GeB6MZ8wMtFDG6w_Bq-xLoaochsEF1uIsG4iPaz9BBQHXO076eBe1KkG6oKg/s1600/image.jpeg",
     "copyright": "© 2026 महर्षि मेँहीँ अमृत साहित्य-भण्डार • ज्ञान, योग और भक्ति की पावन अमृत त्रिवेणी",
@@ -8,716 +8,672 @@
     "whatsappUrl": "https://wa.me/918294765784",
     "loginUrl": ""
   },
-  "topMenu": [
+  "navMenu": [
     {
-      "order": 1,
       "label": "मुख्य पृष्ठ",
       "category": "all",
       "url": "https://guru101maharaj.blogspot.com/2026/12/home-screen.html"
     },
     {
-      "order": 2,
       "label": "संकलन",
       "category": "संकलन",
       "url": ""
     },
     {
-      "order": 3,
       "label": "टीका",
       "category": "टीका",
       "url": ""
     },
     {
-      "order": 4,
       "label": "रचना",
       "category": "रचना",
       "url": ""
     },
     {
-      "order": 5,
       "label": "प्रवचन",
       "category": "प्रवचन",
       "url": ""
     },
     {
-      "order": 6,
       "label": "जीवनी",
       "category": "जीवनी",
       "url": ""
     },
     {
-      "order": 7,
       "label": "अन्य अनमोल ग्रंथ",
       "category": "अन्य अनमोल ग्रंथ",
       "url": ""
     },
     {
-      "order": 8,
       "label": "अमृत सन्देश",
       "category": "अमृत सन्देश",
       "url": ""
     },
     {
-      "order": 9,
       "label": "बोध कथाएँ",
       "category": "बोध कथाएँ",
       "url": ""
     },
     {
-      "order": 10,
       "label": "संस्मरण",
       "category": "संस्मरण",
       "url": ""
     },
     {
-      "order": 11,
       "label": "शांति-सन्देश",
       "category": "शांति-सन्देश",
       "url": ""
     },
     {
-      "order": 12,
       "label": "संतमत भजन",
       "category": "संतमत भजन",
       "url": ""
     },
     {
-      "order": 13,
       "label": "शब्दकोश",
       "category": "शब्दकोश",
       "url": ""
     },
     {
-      "order": 14,
       "label": "फोटो गैलेरी",
       "category": "फोटो गैलेरी",
       "url": ""
     },
     {
-      "order": 15,
       "label": "संपर्क करें",
       "category": "contact",
       "url": "https://wa.me/918294765784"
     }
   ],
-  "amritVachan": [
-    {
-      "order": 1,
-      "quote": "\"मनुष्य शरीर की सार्थकता इसी में है कि वह सत्संग करे, संयम रखे और अपने भीतर परमात्मा का भजन-ध्यान करे।\""
-    },
-    {
-      "order": 2,
-      "quote": "\"सदाचार के बिना भक्ति और ध्यान की नींव मजबूत नहीं होती; पहले आचरण शुद्ध हो, फिर अन्तर में प्रकाश होता है।\""
-    },
-    {
-      "order": 3,
-      "quote": "\"जो सुख, शान्ति और आनन्द बाहर खोजते हैं, वह वस्तुतः अपने ही अन्तर में स्थित है—सद्गुरु की युक्ति से उसे पहचानें।\""
-    }
+  "quotes": [
+    "\"मनुष्य शरीर की सार्थकता इसी में है कि वह सत्संग करे, संयम रखे और अपने भीतर परमात्मा का भजन-ध्यान करे।\"",
+    "\"सदाचार के बिना भक्ति और ध्यान की नींव मजबूत नहीं होती; पहले आचरण शुद्ध हो, फिर अन्तर में प्रकाश होता है।\"",
+    "\"जो सुख, शान्ति और आनन्द बाहर खोजते हैं, वह वस्तुतः अपने ही अन्तर में स्थित है—सद्गुरु की युक्ति से उसे पहचानें।\""
   ],
-  "leftSidebar": [
-    {
-      "section": "Category",
-      "label": "सभी साहित्य",
-      "filterValue": "all",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/home-screen.html"
+  "leftSidebar": {
+    "searchTitle": "खोजें • संबंधित पैराग्राफ पाएँ",
+    "searchPlaceholder": "कोई शब्द लिखकर पूरे ब्लॉग में खोजें...",
+    "categoriesTitle": "साहित्य श्रेणियाँ",
+    "categories": [
+      {
+        "label": "सभी साहित्य",
+        "category": "all",
+        "url": "https://guru101maharaj.blogspot.com/2026/12/home-screen.html"
+      },
+      {
+        "label": "संकलन",
+        "category": "संकलन",
+        "url": ""
+      },
+      {
+        "label": "टीका",
+        "category": "टीका",
+        "url": ""
+      },
+      {
+        "label": "रचना",
+        "category": "रचना",
+        "url": ""
+      },
+      {
+        "label": "प्रवचन",
+        "category": "प्रवचन",
+        "url": ""
+      },
+      {
+        "label": "जीवनी",
+        "category": "जीवनी",
+        "url": ""
+      },
+      {
+        "label": "अन्य अनमोल ग्रंथ",
+        "category": "अन्य अनमोल ग्रंथ",
+        "url": ""
+      },
+      {
+        "label": "अमृत सन्देश",
+        "category": "अमृत सन्देश",
+        "url": ""
+      },
+      {
+        "label": "बोध कथाएँ",
+        "category": "बोध कथाएँ",
+        "url": ""
+      },
+      {
+        "label": "संस्मरण",
+        "category": "संस्मरण",
+        "url": ""
+      },
+      {
+        "label": "शांति-सन्देश",
+        "category": "शांति-सन्देश",
+        "url": ""
+      },
+      {
+        "label": "संतमत भजन",
+        "category": "संतमत भजन",
+        "url": ""
+      },
+      {
+        "label": "शब्दकोश",
+        "category": "शब्दकोश",
+        "url": ""
+      },
+      {
+        "label": "फोटो गैलेरी",
+        "category": "फोटो गैलेरी",
+        "url": ""
+      }
+    ],
+    "groupsTitle": "संकलन, टीका व रचना",
+    "bookGroups": [
+      {
+        "heading": "संकलन",
+        "category": "संकलन",
+        "items": [
+          {
+            "label": "सत्संग-योग (चारों भाग)",
+            "filterText": "सत्संग-योग (चारों भाग)",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "टीका",
+        "category": "टीका",
+        "items": [
+          {
+            "label": "रामचरितमानस-सार-सटीक",
+            "filterText": "रामचरितमानस-सार-सटीक",
+            "url": ""
+          },
+          {
+            "label": "श्रीगीता-योग-प्रकाश",
+            "filterText": "श्रीगीता-योग-प्रकाश",
+            "url": ""
+          },
+          {
+            "label": "संतवाणी सटीक",
+            "filterText": "संतवाणी सटीक",
+            "url": ""
+          },
+          {
+            "label": "विनय-पत्रिका-सार सटीक",
+            "filterText": "विनय-पत्रिका-सार सटीक",
+            "url": ""
+          },
+          {
+            "label": "वेद-दर्शन-योग",
+            "filterText": "वेद-दर्शन-योग",
+            "url": ""
+          },
+          {
+            "label": "भावार्थ सहित घट-रामायण-पदावली",
+            "filterText": "भावार्थ सहित घट-रामायण-पदावली",
+            "url": ""
+          },
+          {
+            "label": "Essence of Gita",
+            "filterText": "Essence of Gita",
+            "url": ""
+          },
+          {
+            "label": "Satsang Yog (Part 1)",
+            "filterText": "Satsang Yog (Part 1)",
+            "url": ""
+          },
+          {
+            "label": "Satsang Yog (All 4 Parts)",
+            "filterText": "Satsang Yog (All 4 Parts)",
+            "url": ""
+          },
+          {
+            "label": "Ved Darshan Yoga",
+            "filterText": "Ved Darshan Yoga",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "रचना",
+        "category": "रचना",
+        "items": [
+          {
+            "label": "मोक्ष-दर्शन",
+            "filterText": "मोक्ष-दर्शन",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ पदावली",
+            "filterText": "महर्षि मेँहीँ पदावली",
+            "url": ""
+          },
+          {
+            "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य श्रीधर बाबा)",
+            "filterText": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य श्रीधर बाबा)",
+            "url": ""
+          },
+          {
+            "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य संतसेवी बाबा)",
+            "filterText": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य संतसेवी बाबा)",
+            "url": ""
+          },
+          {
+            "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य छोटेलाल बाबा)",
+            "filterText": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य छोटेलाल बाबा)",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "प्रवचन",
+        "category": "प्रवचन",
+        "items": [
+          {
+            "label": "प्रवचन-माला",
+            "filterText": "प्रवचन-माला",
+            "url": ""
+          },
+          {
+            "label": "सत्संग-सुधा, प्रथम भाग",
+            "filterText": "सत्संग-सुधा, प्रथम भाग",
+            "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-bhag-1.html"
+          },
+          {
+            "label": "सत्संग-सुधा, द्वितीय भाग",
+            "filterText": "सत्संग-सुधा, द्वितीय भाग",
+            "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-bhag-2.html"
+          },
+          {
+            "label": "सत्संग-सुधा, तृतीय भाग",
+            "filterText": "सत्संग-सुधा, तृतीय भाग",
+            "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-bhag-3.html"
+          },
+          {
+            "label": "सत्संग-सुधा, चौथा भाग",
+            "filterText": "सत्संग-सुधा, चौथा भाग",
+            "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-bhag-4.html"
+          },
+          {
+            "label": "ज्ञान-योग-युक्त ईश्वर-भक्ति",
+            "filterText": "ज्ञान-योग-युक्त ईश्वर-भक्ति",
+            "url": "https://guru101maharaj.blogspot.com/2026/12/gyan-yog-yukt-ishwar-bhakti.html"
+          },
+          {
+            "label": "ईश्वर का स्वरूप और उसकी प्राप्ति",
+            "filterText": "ईश्वर का स्वरूप और उसकी प्राप्ति",
+            "url": "https://guru101maharaj.blogspot.com/2026/12/flex0-0-auto.html"
+          },
+          {
+            "label": "सत्संग-सुधा-सागर",
+            "filterText": "सत्संग-सुधा-सागर",
+            "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-sagar.html"
+          },
+          {
+            "label": "उपदेशामृत",
+            "filterText": "उपदेशामृत",
+            "url": ""
+          },
+          {
+            "label": "अनुभव-प्रकाश",
+            "filterText": "अनुभव-प्रकाश",
+            "url": ""
+          },
+          {
+            "label": "वचनामृत",
+            "filterText": "वचनामृत",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ के दिनचर्या उपदेश",
+            "filterText": "महर्षि मेँहीँ के दिनचर्या उपदेश",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "जीवनी",
+        "category": "जीवनी",
+        "items": [
+          {
+            "label": "संक्षिप्त जीवनी",
+            "filterText": "संक्षिप्त जीवनी",
+            "url": ""
+          },
+          {
+            "label": "जीवनी (महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ)",
+            "filterText": "जीवनी (महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ)",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ चरित",
+            "filterText": "महर्षि मेँहीँ चरित",
+            "url": ""
+          },
+          {
+            "label": "Life of Maharshi Mehi",
+            "filterText": "Life of Maharshi Mehi",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "अन्य अनमोल ग्रंथ",
+        "category": "अन्य अनमोल ग्रंथ",
+        "items": [
+          {
+            "label": "महर्षि मेँहीँ अभिनंदन ग्रंथ (सन् 1965)",
+            "filterText": "महर्षि मेँहीँ अभिनंदन ग्रंथ (सन् 1965)",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ",
+            "filterText": "महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ",
+            "url": ""
+          },
+          {
+            "label": "दिल्ली-राजगीर-हरिद्वार अंक",
+            "filterText": "दिल्ली-राजगीर-हरिद्वार अंक",
+            "url": ""
+          }
+        ]
+      }
+    ],
+    "contactBox": {
+      "title": "संपर्क करें",
+      "description": "किसी भी प्रश्न, सुझाव या जानकारी के लिए WhatsApp पर संपर्क करें:",
+      "buttonText": "WhatsApp: 8294765784",
+      "whatsappUrl": "https://wa.me/918294765784"
     },
-    {
-      "section": "Category",
-      "label": "संकलन",
-      "filterValue": "संकलन",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "टीका",
-      "filterValue": "टीका",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "रचना",
-      "filterValue": "रचना",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "प्रवचन",
-      "filterValue": "प्रवचन",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "जीवनी",
-      "filterValue": "जीवनी",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "अन्य अनमोल ग्रंथ",
-      "filterValue": "अन्य अनमोल ग्रंथ",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "अमृत सन्देश",
-      "filterValue": "अमृत सन्देश",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "बोध कथाएँ",
-      "filterValue": "बोध कथाएँ",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "संस्मरण",
-      "filterValue": "संस्मरण",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "शांति-सन्देश",
-      "filterValue": "शांति-सन्देश",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "संतमत भजन",
-      "filterValue": "संतमत भजन",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "शब्दकोश",
-      "filterValue": "शब्दकोश",
-      "url": ""
-    },
-    {
-      "section": "Category",
-      "label": "फोटो गैलेरी",
-      "filterValue": "फोटो गैलेरी",
-      "url": ""
-    },
-    {
-      "section": "संकलन",
-      "label": "सत्संग-योग (चारों भाग)",
-      "filterValue": "सत्संग-योग (चारों भाग)",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "रामचरितमानस-सार-सटीक",
-      "filterValue": "रामचरितमानस-सार-सटीक",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "श्रीगीता-योग-प्रकाश",
-      "filterValue": "श्रीगीता-योग-प्रकाश",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "संतवाणी सटीक",
-      "filterValue": "संतवाणी सटीक",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "विनय-पत्रिका-सार सटीक",
-      "filterValue": "विनय-पत्रिका-सार सटीक",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "वेद-दर्शन-योग",
-      "filterValue": "वेद-दर्शन-योग",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "भावार्थ सहित घट-रामायण-पदावली",
-      "filterValue": "भावार्थ सहित घट-रामायण-पदावली",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "Essence of Gita",
-      "filterValue": "Essence of Gita",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "Satsang Yog (Part 1)",
-      "filterValue": "Satsang Yog (Part 1)",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "Satsang Yog (All 4 Parts)",
-      "filterValue": "Satsang Yog (All 4 Parts)",
-      "url": ""
-    },
-    {
-      "section": "टीका",
-      "label": "Ved Darshan Yoga",
-      "filterValue": "Ved Darshan Yoga",
-      "url": ""
-    },
-    {
-      "section": "रचना",
-      "label": "मोक्ष-दर्शन",
-      "filterValue": "मोक्ष-दर्शन",
-      "url": ""
-    },
-    {
-      "section": "रचना",
-      "label": "महर्षि मेँहीँ पदावली",
-      "filterValue": "महर्षि मेँहीँ पदावली",
-      "url": ""
-    },
-    {
-      "section": "रचना",
-      "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य श्रीधर बाबा)",
-      "filterValue": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य श्रीधर बाबा)",
-      "url": ""
-    },
-    {
-      "section": "रचना",
-      "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य संतसेवी बाबा)",
-      "filterValue": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य संतसेवी बाबा)",
-      "url": ""
-    },
-    {
-      "section": "रचना",
-      "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य छोटेलाल बाबा)",
-      "filterValue": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य छोटेलाल बाबा)",
-      "url": ""
-    },
-    {
-      "section": "प्रवचन",
-      "label": "प्रवचन-माला",
-      "filterValue": "प्रवचन-माला",
-      "url": ""
-    },
-    {
-      "section": "प्रवचन",
-      "label": "सत्संग-सुधा, प्रथम भाग",
-      "filterValue": "सत्संग-सुधा, प्रथम भाग",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-bhag-1.html"
-    },
-    {
-      "section": "प्रवचन",
-      "label": "सत्संग-सुधा, द्वितीय भाग",
-      "filterValue": "सत्संग-सुधा, द्वितीय भाग",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-bhag-2.html"
-    },
-    {
-      "section": "प्रवचन",
-      "label": "सत्संग-सुधा, तृतीय भाग",
-      "filterValue": "सत्संग-सुधा, तृतीय भाग",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-bhag-3.html"
-    },
-    {
-      "section": "प्रवचन",
-      "label": "सत्संग-सुधा, चौथा भाग",
-      "filterValue": "सत्संग-सुधा, चौथा भाग",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-bhag-4.html"
-    },
-    {
-      "section": "प्रवचन",
-      "label": "ज्ञान-योग-युक्त ईश्वर-भक्ति",
-      "filterValue": "ज्ञान-योग-युक्त ईश्वर-भक्ति",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/gyan-yog-yukt-ishwar-bhakti.html"
-    },
-    {
-      "section": "प्रवचन",
-      "label": "ईश्वर का स्वरूप और उसकी प्राप्ति",
-      "filterValue": "ईश्वर का स्वरूप और उसकी प्राप्ति",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/flex0-0-auto.html"
-    },
-    {
-      "section": "प्रवचन",
-      "label": "महर्षि मेँहीँ सत्संग-सुधा-सागर",
-      "filterValue": "महर्षि मेँहीँ सत्संग-सुधा-सागर",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-sagar.html"
-    },
-    {
-      "section": "प्रवचन",
-      "label": "उपदेशामृत",
-      "filterValue": "उपदेशामृत",
-      "url": ""
-    },
-    {
-      "section": "प्रवचन",
-      "label": "अनुभव-प्रकाश",
-      "filterValue": "अनुभव-प्रकाश",
-      "url": ""
-    },
-    {
-      "section": "प्रवचन",
-      "label": "वचनामृत",
-      "filterValue": "वचनामृत",
-      "url": ""
-    },
-    {
-      "section": "प्रवचन",
-      "label": "महर्षि मेँहीँ के दिनचर्या उपदेश",
-      "filterValue": "महर्षि मेँहीँ के दिनचर्या उपदेश",
-      "url": ""
-    },
-    {
-      "section": "जीवनी",
-      "label": "संक्षिप्त जीवनी",
-      "filterValue": "संक्षिप्त जीवनी",
-      "url": ""
-    },
-    {
-      "section": "जीवनी",
-      "label": "जीवनी (महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ)",
-      "filterValue": "जीवनी (महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ)",
-      "url": ""
-    },
-    {
-      "section": "जीवनी",
-      "label": "महर्षि मेँहीँ चरित",
-      "filterValue": "महर्षि मेँहीँ चरित",
-      "url": ""
-    },
-    {
-      "section": "जीवनी",
-      "label": "Life of Maharshi Mehi",
-      "filterValue": "Life of Maharshi Mehi",
-      "url": ""
-    },
-    {
-      "section": "अन्य अनमोल ग्रंथ",
-      "label": "महर्षि मेँहीँ अभिनंदन ग्रंथ (सन् 1965)",
-      "filterValue": "महर्षि मेँहीँ अभिनंदन ग्रंथ (सन् 1965)",
-      "url": ""
-    },
-    {
-      "section": "अन्य अनमोल ग्रंथ",
-      "label": "महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ",
-      "filterValue": "महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ",
-      "url": ""
-    },
-    {
-      "section": "अन्य अनमोल ग्रंथ",
-      "label": "दिल्ली-राजगीर-हरिद्वार अंक",
-      "filterValue": "दिल्ली-राजगीर-हरिद्वार अंक",
-      "url": ""
-    },
-    {
-      "section": "contactBox.title",
-      "label": "संपर्क करें",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "contactBox.description",
-      "label": "किसी भी प्रश्न, सुझाव या जानकारी के लिए WhatsApp पर संपर्क करें:",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "contactBox.buttonText",
-      "label": "WhatsApp: 8294765784",
-      "filterValue": "",
-      "url": "https://wa.me/918294765784"
-    }
-  ],
-  "guruCard": {
-    "title": "परम आराध्य गुरुदेव",
-    "name": "महर्षि मेँहीँ परमहंस जी महाराज",
-    "description": "संतमत के महान आचार्य, जिनका पूरा साहित्य ज्ञान, योग और भक्ति की पावन अमृत त्रिवेणी है।",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9-Qr7BUELm1HTsKn2My8IPF_d6sm7qIRew6XRtFs6Hp5om2ELT0GGr_58lK3fNMFhkfZFJQC0X3MMz0ZIjSxU3Hf6HXvvyxdnm7G4LTn4g8pKWZiD3V2RnlEGY8iDFFNYtXyqLxqC263GoONKL0pl5WjsgRZa-JTHRQfEncpCdxLbsGvaYwLwheHLedsB/s1600/images.jpeg"
+    "newItemsTitle": "नयी चीजें",
+    "newItems": [
+      {
+        "id": 1,
+        "title": "नया पृष्ठ: सत्संग-सुधा-सागर (330 प्रवचन)",
+        "date": "28 दिसंबर 2026",
+        "detail": "सत्संग-सुधा-सागर के सभी 330 प्रवचनों को 11 भागों (प्रत्येक भाग में 30 प्रवचन) में व्यवस्थित करके नया पृष्ठ जोड़ा गया है। इसमें विषय-सूची खोज और ऑडियो पठन की सुविधा शामिल है।",
+        "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-sagar.html"
+      },
+      {
+        "id": 2,
+        "title": "नया फीचर: संतमत-सत्संग परिवार रजिस्ट्रेशन व लॉग इन",
+        "date": "28 दिसंबर 2026",
+        "detail": "अब सभी पाठक एक बार अपना नाम, पूरा पता, जिला, राज्य, देश, पिन कोड और मोबाइल नंबर भरकर निःशुल्क रजिस्टर कर सकते हैं। एक बार लॉग इन करने के बाद बार-बार लॉग इन नहीं करना पड़ेगा।",
+        "url": ""
+      },
+      {
+        "id": 3,
+        "title": "शीघ्र आ रहा है: पदावली व अन्य अनमोल ग्रंथ",
+        "date": "आगामी",
+        "detail": "सत्संग-सुधा, गुरु-प्रसादी एवं अन्य अनमोल ग्रंथों के पूर्ण पाठ और ऑडियो संस्करण भी शीघ्र ही इसी साहित्य-भण्डार में जोड़े जाएँगे।",
+        "url": ""
+      }
+    ]
   },
-  "rightSidebar": [
-    {
-      "section": "अमृत सन्देश",
-      "label": "सन्देश-माला",
-      "filterValue": "सन्देश-माला",
-      "url": ""
+  "rightSidebar": {
+    "guruCard": {
+      "title": "परम आराध्य गुरुदेव",
+      "name": "महर्षि मेँहीँ परमहंस जी महाराज",
+      "description": "संतमत के महान आचार्य, जिनका पूरा साहित्य ज्ञान, योग और भक्ति की पावन अमृत त्रिवेणी है।",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9-Qr7BUELm1HTsKn2My8IPF_d6sm7qIRew6XRtFs6Hp5om2ELT0GGr_58lK3fNMFhkfZFJQC0X3MMz0ZIjSxU3Hf6HXvvyxdnm7G4LTn4g8pKWZiD3V2RnlEGY8iDFFNYtXyqLxqC263GoONKL0pl5WjsgRZa-JTHRQfEncpCdxLbsGvaYwLwheHLedsB/s1600/images.jpeg"
     },
-    {
-      "section": "अमृत सन्देश",
-      "label": "महर्षि मेँहीँ की सूक्तियाँ",
-      "filterValue": "महर्षि मेँहीँ की सूक्तियाँ",
-      "url": ""
+    "groupsTitle": "प्रवचन, जीवनी व संस्मरण",
+    "bookGroups": [
+      {
+        "heading": "अमृत सन्देश",
+        "category": "अमृत सन्देश",
+        "items": [
+          {
+            "label": "सन्देश-माला",
+            "filterText": "सन्देश-माला",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ की सूक्तियाँ",
+            "filterText": "महर्षि मेँहीँ की सूक्तियाँ",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ सूक्ति सुधा सागर",
+            "filterText": "महर्षि मेँहीँ सूक्ति सुधा सागर",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ अनुभव ज्ञान",
+            "filterText": "महर्षि मेँहीँ अनुभव ज्ञान",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ – जीवन और उपदेश",
+            "filterText": "महर्षि मेँहीँ – जीवन और उपदेश",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ – जीवन और सन्देश",
+            "filterText": "महर्षि मेँहीँ – जीवन और सन्देश",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "बोध कथाएँ",
+        "category": "बोध कथाएँ",
+        "items": [
+          {
+            "label": "कथा-माला",
+            "filterText": "कथा-माला",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ की शिक्षाप्रद कहानियाँ",
+            "filterText": "महर्षि मेँहीँ की शिक्षाप्रद कहानियाँ",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ की बोध कथाएँ",
+            "filterText": "महर्षि मेँहीँ की बोध कथाएँ",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "संस्मरण",
+        "category": "संस्मरण",
+        "items": [
+          {
+            "label": "संस्मरण-माला",
+            "filterText": "संस्मरण-माला",
+            "url": ""
+          },
+          {
+            "label": "संस्मरण (महर्षि मेँहीँ अभिनंदन ग्रंथ, 1965)",
+            "filterText": "संस्मरण (महर्षि मेँहीँ अभिनंदन ग्रंथ, 1965)",
+            "url": ""
+          },
+          {
+            "label": "संस्मरण (महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ)",
+            "filterText": "संस्मरण (महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ)",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ के रोचक संस्मरण",
+            "filterText": "महर्षि मेँहीँ के रोचक संस्मरण",
+            "url": ""
+          },
+          {
+            "label": "गुरुदेव के मधुर संस्मरण",
+            "filterText": "गुरुदेव के मधुर संस्मरण",
+            "url": ""
+          },
+          {
+            "label": "सद्गुरु की महिमा-गाथा",
+            "filterText": "सद्गुरु की महिमा-गाथा",
+            "url": ""
+          },
+          {
+            "label": "सद्गुरु मेँहीँ महिमा",
+            "filterText": "सद्गुरु मेँहीँ महिमा",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ के संस्मरण",
+            "filterText": "महर्षि मेँहीँ के संस्मरण",
+            "url": ""
+          },
+          {
+            "label": "सद्गुरु महर्षि मेँहीँ की अद्भुत लीला",
+            "filterText": "सद्गुरु महर्षि मेँहीँ की अद्भुत लीला",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "शांति-सन्देश",
+        "category": "शांति-सन्देश",
+        "items": [
+          {
+            "label": "2022",
+            "filterText": "2022",
+            "url": ""
+          },
+          {
+            "label": "2023",
+            "filterText": "2023",
+            "url": ""
+          },
+          {
+            "label": "2024",
+            "filterText": "2024",
+            "url": ""
+          },
+          {
+            "label": "2025",
+            "filterText": "2025",
+            "url": ""
+          },
+          {
+            "label": "2026",
+            "filterText": "2026",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "संतमत भजन",
+        "category": "संतमत भजन",
+        "items": [
+          {
+            "label": "संत-वचनावली सटीक",
+            "filterText": "संत-वचनावली सटीक",
+            "url": ""
+          },
+          {
+            "label": "संत-भजनावली सटीक",
+            "filterText": "संत-भजनावली सटीक",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ के प्रिय भजन",
+            "filterText": "महर्षि मेँहीँ के प्रिय भजन",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ गीतांजलि",
+            "filterText": "महर्षि मेँहीँ गीतांजलि",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "शब्दकोश",
+        "category": "शब्दकोश",
+        "items": [
+          {
+            "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य संतसेवी बाबा) से साभार",
+            "filterText": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य संतसेवी बाबा) से साभार",
+            "url": ""
+          },
+          {
+            "label": "महर्षि मेँहीँ शब्दकोश",
+            "filterText": "महर्षि मेँहीँ शब्दकोश",
+            "url": ""
+          },
+          {
+            "label": "संत-वचनावली सटीक से साभार",
+            "filterText": "संत-वचनावली सटीक से साभार",
+            "url": ""
+          },
+          {
+            "label": "संत-भजनावली सटीक से साभार",
+            "filterText": "संत-भजनावली सटीक से साभार",
+            "url": ""
+          },
+          {
+            "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य छोटेलाल बाबा) से साभार",
+            "filterText": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य छोटेलाल बाबा) से साभार",
+            "url": ""
+          }
+        ]
+      }
+    ],
+    "galleryTitle": "फोटो गैलेरी",
+    "galleryItems": [
+      {
+        "label": "गुरु महाराज",
+        "filterText": "गुरु महाराज",
+        "url": ""
+      },
+      {
+        "label": "मुख्य शिष्य",
+        "filterText": "मुख्य शिष्य",
+        "url": ""
+      },
+      {
+        "label": "विभिन्न आश्रम",
+        "filterText": "विभिन्न आश्रम",
+        "url": ""
+      }
+    ],
+    "loginBox": {
+      "title": "लॉग इन / रजिस्टर",
+      "description": "खाता बनाने या लॉग इन करने के लिए चुनें:",
+      "loginTab": "लॉग इन",
+      "registerTab": "रजिस्टर",
+      "emailPlaceholder": "मोबाइल नंबर या ईमेल...",
+      "passwordPlaceholder": "पासवर्ड लिखें...",
+      "buttonText": "लॉग इन करें",
+      "registerButtonText": "रजिस्टर करें",
+      "loginUrl": "",
+      "authScriptUrl": "https://script.google.com/macros/s/AKfycbyBdJFwQlkra6tVPAj1GBlTUGGFI9EFiJJq9cjJ7p2Uhq0QlABsjTtDRQXqY3aNkzcErQ/exec"
     },
-    {
-      "section": "अमृत सन्देश",
-      "label": "महर्षि मेँहीँ सूक्ति सुधा सागर",
-      "filterValue": "महर्षि मेँहीँ सूक्ति सुधा सागर",
-      "url": ""
-    },
-    {
-      "section": "अमृत सन्देश",
-      "label": "महर्षि मेँहीँ अनुभव ज्ञान",
-      "filterValue": "महर्षि मेँहीँ अनुभव ज्ञान",
-      "url": ""
-    },
-    {
-      "section": "अमृत सन्देश",
-      "label": "महर्षि मेँहीँ – जीवन और उपदेश",
-      "filterValue": "महर्षि मेँहीँ – जीवन और उपदेश",
-      "url": ""
-    },
-    {
-      "section": "अमृत सन्देश",
-      "label": "महर्षि मेँहीँ – जीवन और सन्देश",
-      "filterValue": "महर्षि मेँहीँ – जीवन और सन्देश",
-      "url": ""
-    },
-    {
-      "section": "बोध कथाएँ",
-      "label": "कथा-माला",
-      "filterValue": "कथा-माला",
-      "url": ""
-    },
-    {
-      "section": "बोध कथाएँ",
-      "label": "महर्षि मेँहीँ की शिक्षाप्रद कहानियाँ",
-      "filterValue": "महर्षि मेँहीँ की शिक्षाप्रद कहानियाँ",
-      "url": ""
-    },
-    {
-      "section": "बोध कथाएँ",
-      "label": "महर्षि मेँहीँ की बोध कथाएँ",
-      "filterValue": "महर्षि मेँहीँ की बोध कथाएँ",
-      "url": ""
-    },
-    {
-      "section": "संस्मरण",
-      "label": "संस्मरण-माला",
-      "filterValue": "संस्मरण-माला",
-      "url": ""
-    },
-    {
-      "section": "संस्मरण",
-      "label": "संस्मरण (महर्षि मेँहीँ अभिनंदन ग्रंथ, 1965)",
-      "filterValue": "संस्मरण (महर्षि मेँहीँ अभिनंदन ग्रंथ, 1965)",
-      "url": ""
-    },
-    {
-      "section": "संस्मरण",
-      "label": "संस्मरण (महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ)",
-      "filterValue": "संस्मरण (महर्षि मेँहीँ जन्मशती अभिनंदन ग्रंथ)",
-      "url": ""
-    },
-    {
-      "section": "संस्मरण",
-      "label": "महर्षि मेँहीँ के रोचक संस्मरण",
-      "filterValue": "महर्षि मेँहीँ के रोचक संस्मरण",
-      "url": ""
-    },
-    {
-      "section": "संस्मरण",
-      "label": "गुरुदेव के मधुर संस्मरण",
-      "filterValue": "गुरुदेव के मधुर संस्मरण",
-      "url": ""
-    },
-    {
-      "section": "संस्मरण",
-      "label": "सद्गुरु की महिमा-गाथा",
-      "filterValue": "सद्गुरु की महिमा-गाथा",
-      "url": ""
-    },
-    {
-      "section": "संस्मरण",
-      "label": "सद्गुरु मेँहीँ महिमा",
-      "filterValue": "सद्गुरु मेँहीँ महिमा",
-      "url": ""
-    },
-    {
-      "section": "संस्मरण",
-      "label": "महर्षि मेँहीँ के संस्मरण",
-      "filterValue": "महर्षि मेँहीँ के संस्मरण",
-      "url": ""
-    },
-    {
-      "section": "संस्मरण",
-      "label": "सद्गुरु महर्षि मेँहीँ की अद्भुत लीला",
-      "filterValue": "सद्गुरु महर्षि मेँहीँ की अद्भुत लीला",
-      "url": ""
-    },
-    {
-      "section": "शांति-सन्देश",
-      "label": "2022",
-      "filterValue": "2022",
-      "url": ""
-    },
-    {
-      "section": "शांति-सन्देश",
-      "label": "2023",
-      "filterValue": "2023",
-      "url": ""
-    },
-    {
-      "section": "शांति-सन्देश",
-      "label": "2024",
-      "filterValue": "2024",
-      "url": ""
-    },
-    {
-      "section": "शांति-सन्देश",
-      "label": "2025",
-      "filterValue": "2025",
-      "url": ""
-    },
-    {
-      "section": "शांति-सन्देश",
-      "label": "2026",
-      "filterValue": "2026",
-      "url": ""
-    },
-    {
-      "section": "संतमत भजन",
-      "label": "संत-वचनावली सटीक",
-      "filterValue": "संत-वचनावली सटीक",
-      "url": ""
-    },
-    {
-      "section": "संतमत भजन",
-      "label": "संत-भजनावली सटीक",
-      "filterValue": "संत-भजनावली सटीक",
-      "url": ""
-    },
-    {
-      "section": "संतमत भजन",
-      "label": "महर्षि मेँहीँ के प्रिय भजन",
-      "filterValue": "महर्षि मेँहीँ के प्रिय भजन",
-      "url": ""
-    },
-    {
-      "section": "संतमत भजन",
-      "label": "महर्षि मेँहीँ गीतांजलि",
-      "filterValue": "महर्षि मेँहीँ गीतांजलि",
-      "url": ""
-    },
-    {
-      "section": "शब्दकोश",
-      "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य संतसेवी बाबा) से साभार",
-      "filterValue": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य संतसेवी बाबा) से साभार",
-      "url": ""
-    },
-    {
-      "section": "शब्दकोश",
-      "label": "महर्षि मेँहीँ शब्दकोश",
-      "filterValue": "महर्षि मेँहीँ शब्दकोश",
-      "url": ""
-    },
-    {
-      "section": "शब्दकोश",
-      "label": "संत-वचनावली सटीक से साभार",
-      "filterValue": "संत-वचनावली सटीक से साभार",
-      "url": ""
-    },
-    {
-      "section": "शब्दकोश",
-      "label": "संत-भजनावली सटीक से साभार",
-      "filterValue": "संत-भजनावली सटीक से साभार",
-      "url": ""
-    },
-    {
-      "section": "शब्दकोश",
-      "label": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य छोटेलाल बाबा) से साभार",
-      "filterValue": "भावार्थ सहित महर्षि मेँहीँ पदावली (पूज्य छोटेलाल बाबा) से साभार",
-      "url": ""
-    },
-    {
-      "section": "फोटो गैलेरी",
-      "label": "गुरु महाराज",
-      "filterValue": "गुरु महाराज",
-      "url": ""
-    },
-    {
-      "section": "फोटो गैलेरी",
-      "label": "मुख्य शिष्य",
-      "filterValue": "मुख्य शिष्य",
-      "url": ""
-    },
-    {
-      "section": "फोटो गैलेरी",
-      "label": "विभिन्न आश्रम",
-      "filterValue": "विभिन्न आश्रम",
-      "url": ""
-    },
-    {
-      "section": "loginBox.title",
-      "label": "लॉग इन / रजिस्टर",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "loginBox.description",
-      "label": "खाता बनाने या लॉग इन करने के लिए चुनें:",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "loginBox.loginTab",
-      "label": "लॉग इन",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "loginBox.registerTab",
-      "label": "रजिस्टर",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "loginBox.emailPlaceholder",
-      "label": "मोबाइल नंबर या ईमेल...",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "loginBox.passwordPlaceholder",
-      "label": "पासवर्ड लिखें...",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "loginBox.buttonText",
-      "label": "लॉग इन करें",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "loginBox.registerButtonText",
-      "label": "रजिस्टर करें",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "loginBox.loginUrl",
-      "label": "",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "loginBox.authScriptUrl",
-      "label": "https://script.google.com/macros/s/AKfycbyBdJFwQlkra6tVPAj1GBlTUGGFI9EFiJJq9cjJ7p2Uhq0QlABsjTtDRQXqY3aNkzcErQ/exec",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "dictionaryTitle",
-      "label": "शब्दकोश",
-      "filterValue": "",
-      "url": ""
-    },
-    {
-      "section": "dictionaryPlaceholder",
-      "label": "कोई शब्द लिखें...",
-      "filterValue": "",
-      "url": ""
-    }
-  ],
+    "noticesTitle": "नई सूचना",
+    "notices": [
+      {
+        "id": 1,
+        "title": "सत्संग-सुधा-सागर के 330 प्रवचन अब विषय-सूची व आवाज़ सहित उपलब्ध हैं।",
+        "date": "28 दिसंबर 2026",
+        "detail": "महर्षि मेँहीँ परमहंस जी महाराज के सुप्रसिद्ध ग्रन्थ 'सत्संग-सुधा-सागर' के सभी 330 प्रवचनों की विषय-सूची अब एक ही पृष्ठ पर भाग-वार उपलब्ध है। आप किसी भी प्रवचन को खोजकर खोल सकते हैं और हिन्दी आवाज़ में सुन भी सकते हैं।",
+        "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-sagar.html"
+      },
+      {
+        "id": 2,
+        "title": "अमृत साहित्य-भण्डार की सभी सामग्री पूर्णतः निःशुल्क है।",
+        "date": "28 दिसंबर 2026",
+        "detail": "इस ब्लॉग पर उपलब्ध सभी संकलन, टीका, रचना, प्रवचन, जीवनी, अन्य अनमोल ग्रंथ एवं संस्मरण बिना किसी शुल्क के उपलब्ध हैं। व्यक्तिगत सुविधा व संतमत-सत्संग परिवार से जुड़ने के लिए केवल एक बार रजिस्टर और लॉग इन करना आवश्यक है।",
+        "url": ""
+      },
+      {
+        "id": 3,
+        "title": "नये ग्रन्थ और सुझाव भेजने हेतु WhatsApp (8294765784) पर संपर्क करें।",
+        "date": "28 दिसंबर 2026",
+        "detail": "यदि आप किसी ग्रन्थ के पाठ में सुधार का सुझाव देना चाहते हैं या कोई अन्य सत्संग-सामग्री जुड़वाना चाहते हैं, तो दायें भाग में दिए गए WhatsApp बटन से सीधे संपर्क कर सकते हैं।",
+        "url": ""
+      }
+    ],
+    "dictionaryTitle": "शब्दकोश",
+    "dictionaryPlaceholder": "कोई शब्द लिखें..."
+  },
   "posts": [
     {
       "id": 1,
@@ -1523,53 +1479,7 @@
       }
     ]
   },
-  "naiSuchna": [
-    {
-      "id": 1,
-      "title": "सत्संग-सुधा-सागर के 330 प्रवचन अब विषय-सूची व आवाज़ सहित उपलब्ध हैं।",
-      "date": "28 दिसंबर 2026",
-      "detail": "महर्षि मेँहीँ परमहंस जी महाराज के सुप्रसिद्ध ग्रन्थ 'सत्संग-सुधा-सागर' के सभी 330 प्रवचनों की विषय-सूची अब एक ही पृष्ठ पर भाग-वार उपलब्ध है। आप किसी भी प्रवचन को खोजकर खोल सकते हैं और हिन्दी आवाज़ में सुन भी सकते हैं।",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-sagar.html"
-    },
-    {
-      "id": 2,
-      "title": "अमृत साहित्य-भण्डार की सभी सामग्री पूर्णतः निःशुल्क है।",
-      "date": "28 दिसंबर 2026",
-      "detail": "इस ब्लॉग पर उपलब्ध सभी संकलन, टीका, रचना, प्रवचन, जीवनी, अन्य अनमोल ग्रंथ एवं संस्मरण बिना किसी शुल्क के उपलब्ध हैं। व्यक्तिगत सुविधा व संतमत-सत्संग परिवार से जुड़ने के लिए केवल एक बार रजिस्टर और लॉग इन करना आवश्यक है।",
-      "url": ""
-    },
-    {
-      "id": 3,
-      "title": "नये ग्रन्थ और सुझाव भेजने हेतु WhatsApp (8294765784) पर संपर्क करें।",
-      "date": "28 दिसंबर 2026",
-      "detail": "यदि आप किसी ग्रन्थ के पाठ में सुधार का सुझाव देना चाहते हैं या कोई अन्य सत्संग-सामग्री जुड़वाना चाहते हैं, तो दायें भाग में दिए गए WhatsApp बटन से सीधे संपर्क कर सकते हैं।",
-      "url": ""
-    }
-  ],
-  "nayiChije": [
-    {
-      "id": 1,
-      "title": "नया पृष्ठ: सत्संग-सुधा-सागर (330 प्रवचन)",
-      "date": "28 दिसंबर 2026",
-      "detail": "सत्संग-सुधा-सागर के सभी 330 प्रवचनों को 11 भागों (प्रत्येक भाग में 30 प्रवचन) में व्यवस्थित करके नया पृष्ठ जोड़ा गया है। इसमें विषय-सूची खोज और ऑडियो पठन की सुविधा शामिल है।",
-      "url": "https://guru101maharaj.blogspot.com/2026/12/satsang-sudha-sagar.html"
-    },
-    {
-      "id": 2,
-      "title": "नया फीचर: संतमत-सत्संग परिवार रजिस्ट्रेशन व लॉग इन",
-      "date": "28 दिसंबर 2026",
-      "detail": "अब सभी पाठक एक बार अपना नाम, पूरा पता, जिला, राज्य, देश, पिन कोड और मोबाइल नंबर भरकर निःशुल्क रजिस्टर कर सकते हैं। एक बार लॉग इन करने के बाद बार-बार लॉग इन नहीं करना पड़ेगा।",
-      "url": ""
-    },
-    {
-      "id": 3,
-      "title": "शीघ्र आ रहा है: पदावली व अन्य अनमोल ग्रंथ",
-      "date": "आगामी",
-      "detail": "सत्संग-सुधा, गुरु-प्रसादी एवं अन्य अनमोल ग्रंथों के पूर्ण पाठ और ऑडियो संस्करण भी शीघ्र ही इसी साहित्य-भण्डार में जोड़े जाएँगे।",
-      "url": ""
-    }
-  ],
-  "shabdkosh": [
+  "dictionary": [
     {
       "word": "सत्संग",
       "meaning": "सत्य का संग अर्थात् ईश्वर, संत-महापुरुषों की वाणी, ध्यान-भजन एवं सद्विचारों के साथ जुड़ना।",
